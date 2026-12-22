@@ -29,6 +29,7 @@ A collection of 19 C programs prepared for a college Turbo C / Turbo C++ environ
 | [PR17.c](TurboC_Programs/PR17.c) | Doubly Linked List Operations |
 | [PR18.c](TurboC_Programs/PR18.c) | Sorted Singly Linked List |
 | [PR19.c](TurboC_Programs/PR19.c) | Binary Tree Operations |
+| [all](TurboC_Programs/all) | All 19 programs combined in a single file |
 
 ## Explore by topic
 
