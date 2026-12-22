@@ -1,25 +1,53 @@
 # C Programs V2
 
-Data Structure C programs (Turbo C style) for practical.
+![C language](https://img.shields.io/badge/Language-C-4269a6?style=for-the-badge&logo=c&logoColor=white)
+![19 exercises](https://img.shields.io/badge/Exercises-19-18233c?style=for-the-badge)
+![Data structures and algorithms](https://img.shields.io/badge/Focus-DSA-18233c?style=for-the-badge)
 
-| No. | Program | File |
-|-----|---------|------|
-| 1 | Linear search in an unsorted list | 01-linear-search.c |
-| 2 | Binary search | 02-binary-search.c |
-| 3 | Bubble sort | 03-bubble-sort.c |
-| 4 | Quick sort | 04-quick-sort.c |
-| 5 | Straight selection sort | 05-selection-sort.c |
-| 6 | Insertion sort | 06-insertion-sort.c |
-| 7 | Shell sort | 07-shell-sort.c |
-| 8 | Merge sort | 08-merge-sort.c |
-| 9 | Radix sort | 09-radix-sort.c |
-| 10 | Stack operations | 10-stack-operations.c |
-| 11 | Infix to postfix conversion | 11-infix-to-postfix.c |
-| 12 | Postfix evaluation | 12-postfix-evaluation.c |
-| 13 | Simple queue operations | 13-simple-queue.c |
-| 14 | Double ended queue operations | 14-double-ended-queue.c |
-| 15 | Circular queue operations | 15-circular-queue.c |
-| 16 | Singly linked list operations | 16-singly-linked-list.c |
-| 17 | Doubly linked list operations | 17-doubly-linked-list.c |
-| 18 | Insert element in sorted linked list | 18-sorted-linked-list-insert.c |
-| 19 | Binary tree operations | 19-binary-tree.c |
+A collection of 19 C programs prepared for a college Turbo C / Turbo C++ environment.
+
+## Programs
+
+| File | Program |
+| --- | --- |
+| [PR1.c](TurboC_Programs/PR1.c) | Linear Search |
+| [PR2.c](TurboC_Programs/PR2.c) | Binary Search |
+| [PR3.c](TurboC_Programs/PR3.c) | Bubble Sort |
+| [PR4.c](TurboC_Programs/PR4.c) | Quick Sort |
+| [PR5.c](TurboC_Programs/PR5.c) | Selection Sort |
+| [PR6.c](TurboC_Programs/PR6.c) | Insertion Sort |
+| [PR7.c](TurboC_Programs/PR7.c) | Shell Sort |
+| [PR8.c](TurboC_Programs/PR8.c) | Merge Sort |
+| [PR9.c](TurboC_Programs/PR9.c) | Radix Sort |
+| [PR10.c](TurboC_Programs/PR10.c) | Stack Operations |
+| [PR11.c](TurboC_Programs/PR11.c) | Infix to Postfix Conversion |
+| [PR12.c](TurboC_Programs/PR12.c) | Postfix Expression Evaluation |
+| [PR13.c](TurboC_Programs/PR13.c) | Simple Queue Operations |
+| [PR14.c](TurboC_Programs/PR14.c) | Double Ended Queue (Deque) |
+| [PR15.c](TurboC_Programs/PR15.c) | Circular Queue Operations |
+| [PR16.c](TurboC_Programs/PR16.c) | Singly Linked List Operations |
+| [PR17.c](TurboC_Programs/PR17.c) | Doubly Linked List Operations |
+| [PR18.c](TurboC_Programs/PR18.c) | Sorted Singly Linked List |
+| [PR19.c](TurboC_Programs/PR19.c) | Binary Tree Operations |
+
+## Explore by topic
+
+| Topic | Programs |
+| --- | --- |
+| Searching & sorting | PR1–PR9 |
+| Stacks & expression handling | PR10–PR12 |
+| Queues | PR13–PR15 |
+| Linked lists | PR16–PR18 |
+| Trees | PR19 |
+
+## How to use
+
+1. Open the [program collection](TurboC_Programs).
+
+2. Choose a program from the table above and inspect its source.
+
+3. Run it in the intended Turbo C / Turbo C++ learning environment.
+
+4. For modern GCC/Clang, review legacy headers, console functions, and compiler-specific code before attempting to build.
+
+> **Scope:** This is a collection of educational legacy C exercises, not a modern portable C library. No program output is represented as tested in this documentation update.
