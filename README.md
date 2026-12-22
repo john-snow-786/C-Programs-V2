@@ -1,10 +1,10 @@
 # C Programs V2
 
 ![C language](https://img.shields.io/badge/Language-C-4269a6?style=for-the-badge&logo=c&logoColor=white)
-![19 exercises](https://img.shields.io/badge/Exercises-19-18233c?style=for-the-badge)
+![20 exercises](https://img.shields.io/badge/Exercises-20-18233c?style=for-the-badge)
 ![Data structures and algorithms](https://img.shields.io/badge/Focus-DSA-18233c?style=for-the-badge)
 
-A collection of 19 C programs prepared for a college Turbo C / Turbo C++ environment.
+A collection of 20 C programs prepared for a college Turbo C / Turbo C++ environment.
 
 ## Programs
 
@@ -29,6 +29,7 @@ A collection of 19 C programs prepared for a college Turbo C / Turbo C++ environ
 | [PR17.c](TurboC_Programs/PR17.c) | Doubly Linked List Operations |
 | [PR18.c](TurboC_Programs/PR18.c) | Sorted Singly Linked List |
 | [PR19.c](TurboC_Programs/PR19.c) | Binary Tree Operations |
+| [PR20.c](TurboC_Programs/PR20.c) | BFS/DFS Graph Traversal |
 | [all](TurboC_Programs/all) | All 19 programs combined in a single file |
 
 ## Explore by topic
@@ -40,6 +41,7 @@ A collection of 19 C programs prepared for a college Turbo C / Turbo C++ environ
 | Queues | PR13–PR15 |
 | Linked lists | PR16–PR18 |
 | Trees | PR19 |
+| Graphs | PR20 |
 
 ## How to use
 
