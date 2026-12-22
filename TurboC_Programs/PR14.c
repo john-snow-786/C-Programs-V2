@@ -1,10 +1,11 @@
 #include<stdio.h>
 #include<conio.h>
+#include<stdlib.h>
 #define max 5
 
 int rear=0;
 int front=0;
-static int dq[max];
+static int dq[max+1];
 void rinsert();
 void ldelete();
 void rdelete();
@@ -49,7 +50,7 @@ disp();
 goto x;
 
 case 5:
-exit();
+exit(0);
 default:
 printf("\n\n\t\t ===> you have press wrong key <===\n");
 goto x;
@@ -124,18 +125,25 @@ int value;
 printf("\nEnter an elment ===>");
 scanf("%d",&value);
 
-if(front==1)
+if(front==0)
+{
+front=1;
+rear=1;
+}
+else if(front>1)
+front=front-1;
+else if(rear<max)
+{
+int i;
+for(i=rear;i>=front;i--)
+dq[i+1]=dq[i];
+rear=rear+1;
+}
+else
 {
 printf("\n\t ===> DE QUEUE IS OVERFLOW <=== \n");
 return;
 }
-else if(front==0)
-{
-front=max;
-rear=max;
-}
-else
-front=front=1;
 dq[front]=value;
 }
 

@@ -1,5 +1,5 @@
 #include<stdio.h>
-#include<stdio.h>
+#include<conio.h>
 void insert_sort(int [],int);
 void main()
 {
@@ -22,7 +22,7 @@ k[0]=-0;
 for(i=1;i<=n;i++)
 {
 temp=k[i];
-,j=i-1;
+j=i-1;
 while(temp<k[j])
 {
 k[j+1]=k[j];

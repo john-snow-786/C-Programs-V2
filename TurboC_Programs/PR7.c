@@ -5,7 +5,7 @@ void main()
 {
 int a[10],m,i;
 clrscr();
-printf("How many Element you want to enter==>\n);
+printf("How many Element you want to enter==>\n");
 scanf("%d",&m);
 printf("Enter the element in array:\n");
 for(i=1;i<=m;i++)
